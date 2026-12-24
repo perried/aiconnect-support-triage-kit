@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Blog post with a bare relative mcp path</title>
+    <script src="/aiconnect-elements.js" data-site-key="tpk_demo_local_only" defer></script>
+  </head>
+  <body>
+    <!-- mcp="api/mcp" has no leading slash, so the browser resolves it against this page's folder. -->
+    <aiconnect-chat variant="inline" mcp="api/mcp"></aiconnect-chat>
+  </body>
+</html>

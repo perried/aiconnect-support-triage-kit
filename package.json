@@ -1,0 +1,26 @@
+{
+  "name": "aiconnect-support-triage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An offline support triage kit for sites built with TensorPass AI Connect: embed checks, failure-code lookup and reproduced setup problems.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs demo",
+    "check": "node src/cli.mjs check",
+    "check-samples": "node src/cli.mjs check-samples",
+    "failures": "node src/cli.mjs failures",
+    "lookup": "node src/cli.mjs lookup",
+    "scenarios": "node src/cli.mjs scenarios",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.27",
+    "@tensorpass/aiconnect-elements": "0.1.27",
+    "@tensorpass/aiconnect-react": "0.1.27",
+    "jsdom": "^31.3.0",
+    "playwright-core": "^1.66.1"
+  }
+}
