@@ -15,7 +15,7 @@ It is written from a support specialist's side of the desk: a site owner or visi
 
 ## Run it
 
-Needs Node.js 20 or later. The browser scenarios also need Google Chrome or Chromium (or set `CHROME_PATH`).
+Needs Node.js 22.22.2+ on the 22.x line, 24.15+ on the 24.x line, or 26 or later (jsdom 31 requires this; Node 20 will not work). The browser scenarios also need Google Chrome or Chromium (or set `CHROME_PATH`).
 
 ```bash
 npm install

@@ -5,7 +5,7 @@
   "description": "An offline support triage kit for sites built with TensorPass AI Connect: embed checks, failure-code lookup and reproduced setup problems.",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "demo": "node src/cli.mjs demo",
